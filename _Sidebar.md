@@ -1,10 +1,9 @@
-* 中文
+* [[ 中文 | 主页 ]]
     * [[ 概述 | 概述 ]]
     * [[ 虚拟机规范 | 虚拟机规范 ]]
     * [[ 系统调用 | 系统调用 ]]
     * [[ 资源格式 | 资源格式 ]]
     * [[ 关于 | 关于 ]]
-* English
-    * [[ Home | Home ]]
+* [[ English | Home ]]
     * [[ Overview | Overview ]]
-    * [[ About | about ]]
+    * [[ About | About ]]
